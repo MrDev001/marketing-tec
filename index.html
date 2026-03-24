@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketing Tec - Digital Agency | Web Development, Mobile Apps, Design</title>
+    <meta name="description" content="Marketing Tec is a full-service digital agency offering web development, mobile apps, eCommerce, design, and digital marketing services.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Matter.js Canvas -->
+    <canvas id="matter-canvas"></canvas>
+
+    <!-- Custom Cursor -->
+    <div class="cursor">
+        <div class="cursor-inner"></div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <nav class="nav-container">
+            <a href="#" class="nav-logo">
+                <img src="https://www.marketingtec.com/static/media/logo.c1ede2be.png" alt="Marketing Tec">
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#about" class="nav-link">About Us</a></li>
+                <li><a href="#work" class="nav-link">Case Studies</a></li>
+                <li class="dropdown">
+                    <a href="#services" class="nav-link dropdown-toggle">Services</a>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-section">
+                            <h4>Development</h4>
+                            <a href="#">Website Development</a>
+                            <a href="#">Mobile App Development</a>
+                            <a href="#">Ecommerce Development</a>
+                            <a href="#">Product Development</a>
+                            <a href="#">Software Development</a>
+                            <a href="#">Quality Assurance</a>
+                        </div>
+                        <div class="dropdown-section">
+                            <h4>Design</h4>
+                            <a href="#">Graphic Design</a>
+                            <a href="#">UI/UX Design</a>
+                        </div>
+                        <div class="dropdown-section">
+                            <h4>Digital Marketing</h4>
+                            <a href="#">SEO Services</a>
+                            <a href="#">SEM Services</a>
+                            <a href="#">Social Media</a>
+                        </div>
+                    </div>
+                </li>
+                <li><a href="#blog" class="nav-link">Blog</a></li>
+                <li><a href="#contact" class="nav-link btn-primary">Contact Us</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-video-bg">
+            <div class="video-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="word">We</span>
+                <span class="word">Create</span>
+                <span class="word">Digital</span>
+                <span class="word">Experiences</span>
+            </h1>
+            <p class="hero-subtitle">Full-service digital agency specializing in web development, mobile apps, eCommerce, design, and digital marketing.</p>
+            <a href="#contact" class="btn-primary">
+                <span>Let's Work</span>
+            </a>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Client Logos -->
+    <section class="clients">
+        <div class="clients-track">
+            <div class="client-logo">KFC</div>
+            <div class="client-logo">Kiko Milano</div>
+            <div class="client-logo">Samad Group</div>
+            <div class="client-logo">Dominos</div>
+            <div class="client-logo">Descon</div>
+            <div class="client-logo">Samsung</div>
+            <div class="client-logo">Daily Deli</div>
+            <div class="client-logo">Chat Pandas</div>
+            <div class="client-logo">Lake City</div>
+            <!-- Duplicate for seamless loop -->
+            <div class="client-logo">KFC</div>
+            <div class="client-logo">Kiko Milano</div>
+            <div class="client-logo">Samad Group</div>
+            <div class="client-logo">Dominos</div>
+            <div class="client-logo">Descon</div>
+            <div class="client-logo">Samsung</div>
+            <div class="client-logo">Daily Deli</div>
+            <div class="client-logo">Chat Pandas</div>
+            <div class="client-logo">Lake City</div>
+        </div>
+    </section>
+
+    <!-- Selected Work -->
+    <section id="work" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Selected Work</span>
+                <h2 class="section-title">Our Projects</h2>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-aos="fade-up">
+                    <div class="portfolio-image">
+                        <div class="project-initial">CK</div>
+                        <div class="project-overlay">
+                            <span class="project-tag">Website</span>
+                            <span class="project-tag">UI/UX</span>
+                            <h3>Close-knit Hosiery</h3>
+                            <p>E-commerce platform for premium hosiery</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);">
+                        <div class="project-initial">SG</div>
+                        <div class="project-overlay">
+                            <span class="project-tag">Website</span>
+                            <h3>Samad Group</h3>
+                            <p>Corporate website for conglomerate</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #2d132c 0%, #801336 100%);">
+                        <div class="project-initial">DG</div>
+                        <div class="project-overlay">
+                            <span class="project-tag">Motion Graphics</span>
+                            <h3>Dynamite Gear</h3>
+                            <p>Sports brand identity & motion</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-aos="fade-up">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #0f3460 0%, #16537e 100%);">
+                        <div class="project-initial">AA</div>
+                        <div class="project-overlay">
+                            <span class="project-tag">Website</span>
+                            <span class="project-tag">UI/UX</span>
+                            <h3>AAMS</h3>
+                            <p>Aerial mapping services platform</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #1b4332 0%, #2d6a4f 100%);">
+                        <div class="project-initial">LV</div>
+                        <div class="project-overlay">
+                            <span class="project-tag">Website</span>
+                            <h3>Level Up Vista</h3>
+                            <p>Gaming platform development</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #393e46 0%, #222831 100%);">
+                        <div class="project-initial">CP</div>
+                        <div class="project-overlay">
+                            <span class="project-tag">Website</span>
+                            <span class="project-tag">UI/UX</span>
+                            <h3>Chat Pandas</h3>
+                            <p>Chat application interface</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">What We Do</span>
+                <h2 class="section-title">Our Services</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Designing</h3>
+                    <ul class="service-list">
+                        <li>Branding</li>
+                        <li>Logo</li>
+                        <li>Print Design</li>
+                        <li>Motion Graphics</li>
+                        <li>UI/UX</li>
+                    </ul>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>CMS Websites</h3>
+                    <ul class="service-list">
+                        <li>Webflow</li>
+                        <li>Framer</li>
+                        <li>WordPress</li>
+                        <li>Shopify</li>
+                        <li>Ecommerce</li>
+                    </ul>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Product Development</h3>
+                    <ul class="service-list">
+                        <li>Web Apps</li>
+                        <li>React Native</li>
+                        <li>PHP</li>
+                        <li>MERN Stack</li>
+                        <li>QA Solutions</li>
+                    </ul>
+                </div>
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile Apps</h3>
+                    <ul class="service-list">
+                        <li>Mobile Apps</li>
+                        <li>iOS</li>
+                        <li>Android</li>
+                        <li>React Native</li>
+                        <li>ASO</li>
+                    </ul>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Marketing</h3>
+                    <ul class="service-list">
+                        <li>SEO</li>
+                        <li>SEM</li>
+                        <li>Social Media</li>
+                        <li>PPC</li>
+                        <li>On-Page</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-frame">
+                        <div class="frame-corner tl"></div>
+                        <div class="frame-corner tr"></div>
+                        <div class="frame-corner bl"></div>
+                        <div class="frame-corner br"></div>
+                        <div class="team-placeholder">
+                            <i class="fas fa-users"></i>
+                            <span>Our Team</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <span class="section-label">About Us</span>
+                    <h2>We Build Digital Products That Drive Growth</h2>
+                    <p>We're a team of passionate designers, developers, and marketers dedicated to creating exceptional digital experiences. Our approach combines creativity with technology to deliver results that matter.</p>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="95">0</span>
+                            <span class="stat-symbol">%</span>
+                            <span class="stat-label">Lead Generation (3 months)</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="100">0</span>
+                            <span class="stat-symbol">%</span>
+                            <span class="stat-label">Custom-built Interfaces</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="80">0</span>
+                            <span class="stat-symbol">%</span>
+                            <span class="stat-label">Website Engagement Increase</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="90">0</span>
+                            <span class="stat-symbol">%</span>
+                            <span class="stat-label">Client Retention</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Testimonials</span>
+                <h2 class="section-title">What Clients Say</h2>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-track">
+                    <div class="testimonial-card active">
+                        <p>"Marketing Tec transformed our online presence. Their team delivered a stunning website that increased our conversions by 150%."</p>
+                        <div class="testimonial-author">
+                            <strong>Usman Khan</strong>
+                            <span>CEO, Aams</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"The best agency we've worked with. They understood our vision and executed it perfectly. Highly recommended!"</p>
+                        <div class="testimonial-author">
+                            <strong>CMO</strong>
+                            <span>Fast-growing SaaS Startup</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"Our mobile app has gotten amazing user feedback since launch. The team at Buzz truly cares about delivering quality."</p>
+                        <div class="testimonial-author">
+                            <strong>Jamal Khan</strong>
+                            <span>Level Up Vista</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"Professional, timely, and creative. They exceeded all our expectations and delivered a platform that scales."</p>
+                        <div class="testimonial-author">
+                            <strong>Aleem Ashraf</strong>
+                            <span>Chat Pandas</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-nav">
+                    <button class="nav-btn prev"><i class="fas fa-chevron-left"></i></button>
+                    <div class="nav-dots">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                        <span class="dot" data-index="2"></span>
+                        <span class="dot" data-index="3"></span>
+                    </div>
+                    <button class="nav-btn next"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Get In Touch</span>
+                <h2 class="section-title">Let's Work Together</h2>
+            </div>
+            <div class="contact-wrapper">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label>How did you hear about us?</label>
+                        <select name="hear_about" required>
+                            <option value="">Select an option</option>
+                            <option value="google">Google</option>
+                            <option value="facebook">Facebook</option>
+                            <option value="instagram">Instagram</option>
+                            <option value="email">Email</option>
+                            <option value="referred">Referred</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>I'm interested in</label>
+                        <div class="checkbox-grid">
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="interest" value="website">
+                                <span class="checkmark"></span>
+                                Website
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="interest" value="seo">
+                                <span class="checkmark"></span>
+                                SEO
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="interest" value="uiux">
+                                <span class="checkmark"></span>
+                                UI/UX
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="interest" value="mobile">
+                                <span class="checkmark"></span>
+                                Mobile App
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="interest" value="webapp">
+                                <span class="checkmark"></span>
+                                Web App
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="interest" value="other">
+                                <span class="checkmark"></span>
+                                Other
+                            </label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>What's your budget range?</label>
+                        <div class="radio-group">
+                            <label class="radio-item">
+                                <input type="radio" name="budget" value="2000-5000">
+                                <span class="radio-mark"></span>
+                                $2,000 - $5,000
+                            </label>
+                            <label class="radio-item">
+                                <input type="radio" name="budget" value="5000-10000">
+                                <span class="radio-mark"></span>
+                                $5,000 - $10,000
+                            </label>
+                            <label class="radio-item">
+                                <input type="radio" name="budget" value="10000+">
+                                <span class="radio-mark"></span>
+                                $10,000+
+                            </label>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <input type="text" placeholder="Your Name *" name="name" required>
+                        <input type="email" placeholder="Your Email *" name="email" required>
+                    </div>
+                    <input type="tel" placeholder="Your Phone" name="phone">
+                    <textarea placeholder="Tell us about your project" name="message" rows="5"></textarea>
+                    <button type="submit" class="btn-primary">
+                        <span>Send Message</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-branch">
+                    <h3>New York</h3>
+                    <p>350 Fifth Avenue, Suite 5100, Manhattan, NY 10118</p>
+                    <div class="contact-info">
+                        <a href="tel:+12125551234"><i class="fas fa-phone"></i> +1-212-555-1234</a>
+                        <a href="mailto:ny@marketingtec.com"><i class="fas fa-envelope"></i> ny@marketingtec.com</a>
+                    </div>
+                </div>
+                <div class="footer-branch">
+                    <h3>London</h3>
+                    <p>25 Canada Square, Canary Wharf, London E14 5LQ</p>
+                    <div class="contact-info">
+                        <a href="tel:+442071234567"><i class="fas fa-phone"></i> +44-20-7123-4567</a>
+                        <a href="mailto:uk@marketingtec.com"><i class="fas fa-envelope"></i> uk@marketingtec.com</a>
+                    </div>
+                </div>
+                <div class="footer-branch">
+                    <h3>Dubai</h3>
+                    <p>Level 40, Emirates Towers, Sheikh Zayed Road, Dubai</p>
+                    <div class="contact-info">
+                        <a href="tel:+97141234567"><i class="fas fa-phone"></i> +971-4-123-4567</a>
+                        <a href="mailto:ae@marketingtec.com"><i class="fas fa-envelope"></i> ae@marketingtec.com</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="social-links">
+                    <a href="#" aria-label="Behance"><i class="fab fa-behance"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms Of Use</a>
+                    <a href="#">Careers</a>
+                </div>
+                <p>&copy; 2024 Marketing Tec. All rights reserved.</p>
+            </div>
+        </div>
+        <button class="back-to-top" aria-label="Back to top">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
